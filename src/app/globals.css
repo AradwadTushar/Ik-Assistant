@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Crimson Pro', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #EDE3CF;
+  color: #1D1812;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chronicle-card {
+  background-color: #F8F2E6;
+  border: 1px solid rgba(126, 98, 52, 0.24);
+  box-shadow: 0 2px 12px rgba(48, 36, 18, 0.06);
+}
+
+.chronicle-inset {
+  background-color: #E5D9C0;
+  border: 1px solid rgba(126, 98, 52, 0.2);
+}
+
+.grimoire-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(158, 115, 40, 0.35), transparent);
+}
+
+.bronze-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(158, 115, 40, 0.28), transparent);
+}

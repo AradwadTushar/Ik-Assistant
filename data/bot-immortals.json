@@ -1,0 +1,588 @@
+{
+  "alexander-the-great": {
+    "Name": "Alexander the Great",
+    "Description": "Conqueror of the World",
+    "Troop Type": "Cavalry",
+    "Element": "Earth",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 32,
+      "Agility": 40,
+      "Intelligence": 22,
+      "Physique": 27,
+      "Aptitude": 39,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Eternal Conquest",
+      "Description": "[Passive] Increases Normal Attack damage by 50%\n[Active] Increases damage dealt by 15%/20%/25%/30%/35%/40%/45%/50, increases Attack Speed by 15%/20%/25%/30%/35%/40%/45%/50%, and grants Immunity to all controls for 6s."
+    }
+  },
+  "ashoka": {
+    "Name": "Ashoka",
+    "Description": "Buddhist King",
+    "Troop Type": "Bowman",
+    "Element": "Fire",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 35,
+      "Agility": 34,
+      "Intelligence": 24,
+      "Physique": 27,
+      "Aptitude": 30,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Arrow of Naraka",
+      "Description": "Shoots a powerful arrow towards the enemies directly ahead, inflicting massive Physical Damage (Damage Rate 126%/168%/210%/252%/294%/336%/378%/420%) and has a 50% chance of doubling the attack's damage."
+    },
+    "sprite_path": "/images/sprites/ashoka.png"
+  },
+  "attila": {
+    "Name": "Attila",
+    "Description": "Scourge of God",
+    "Troop Type": "Cavalry",
+    "Element": "Water",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 40,
+      "Agility": 35,
+      "Intelligence": 26,
+      "Physique": 32,
+      "Aptitude": 26,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Wild Corrosion",
+      "Description": "Knocks up all enemy targets within the fan-shaped zone before you, inflicting massive Physical Damage (Damage Rate 69%/92%/115%/138%/161%/184%/207%/230%) and has a 15%/20%/25%/30%/35%/40%/45%/50% chance of Silencing them so that they cannot gain Energy or use Skills for 4s."
+    }
+  },
+  "baldwin-iv": {
+    "Name": "Baldwin IV",
+    "Description": "Leper King",
+    "Troop Type": "Bowman",
+    "Element": "Wind",
+    "Position": "Magic",
+    "Attributes": {
+      "Strength": 16,
+      "Agility": 29,
+      "Intelligence": 47,
+      "Physique": 21,
+      "Aptitude": 40,
+      "Energy Regen.": 66
+    },
+    "Active Skill": {
+      "Name": "Hurricane",
+      "Description": "Summons Tornado that deals Magic Damage (Damage Rate 306%/348%/390%/432%/474%/516%/558%/600%) to 1 random enemy troop, and increases the Magical Damage it receives by 15.3%/17.4%/19.5%/21.6%/23.7%/25.8%/27.9%/30% for 6 seconds. After hitting a target, Tornado has a 50% chance of splitting into two which will continue to attack nearby enemy troops. A tornado can split up to 2 times."
+    }
+  },
+  "charles-the-great": {
+    "Name": "Charles the Great",
+    "Description": "Father of Europe",
+    "Troop Type": "Shieldman",
+    "Element": "Earth",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 22,
+      "Agility": 24,
+      "Intelligence": 21,
+      "Physique": 39,
+      "Aptitude": 35,
+      "Energy Regen.": 64
+    },
+    "Active Skill": {
+      "Name": "Terra Shield",
+      "Description": "Creates a shield for all units that absorbs damage (Absorbing Rate 120%/160%/200%/240%/280%/320%/360%/400%). Your Shield absoption will increase by additional 150% for 6 seconds."
+    }
+  },
+  "cleopatra": {
+    "Name": "Cleopatra",
+    "Description": "Queen of the Nile",
+    "Troop Type": "Bowman",
+    "Element": "Earth",
+    "Position": "Magic",
+    "Attributes": {
+      "Strength": 21,
+      "Agility": 32,
+      "Intelligence": 42,
+      "Physique": 22,
+      "Aptitude": 32,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Entangling Snakes",
+      "Description": "Inflicts Magical Damage (Damage Rate 153%/174%/195%/216%/237%/258%/279%/300%) to all enemies, and reduces the dealt Magical Damage of 2 enemy targets with the highest Magical Attack by 17.9%/20.3%/22.8%/25.2%/27.7%/30.1%/32.6%/35% for 6 seconds."
+    },
+    "sprite_path": "/images/sprites/cleopatra.png"
+  },
+  "el-cid": {
+    "Name": "El Cid",
+    "Description": "Conqueror of Valencia",
+    "Troop Type": "Cavalry",
+    "Element": "Lightning",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 22,
+      "Agility": 17,
+      "Intelligence": 19,
+      "Physique": 39,
+      "Aptitude": 29,
+      "Energy Regen.": 53
+    },
+    "Active Skill": {
+      "Name": "Conquest",
+      "Description": "Reduces the Physical Damage inflicted on your front row troop by 9%/12%/15%/18%/21%/24%/27%/30%, and when they are targeted by Normal attacks, there's a 65% chance of inflicting Physical Damage on the enemy (Damage Rate 30%/40%/50%/60%/70%/80%/90%/100%) for 12s."
+    }
+  },
+  "elizabeth-bathory": {
+    "Name": "Elizabeth Báthory",
+    "Description": "The Blood Countess",
+    "Troop Type": "Bowman",
+    "Element": "Shadow",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 30,
+      "Agility": 47,
+      "Intelligence": 27,
+      "Physique": 30,
+      "Aptitude": 26,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Vampiric Kiss",
+      "Description": "Inflicts Physical Damage (Damage Rate 75%/100%/125%/150%/175%/200%/225%/250%) on 2 random enemy units for every 3 seconds for 15 seconds, and transfers 25% of the damage to the caster's HP. If the target has been already attacked by this skill, inflict Physical Damage (Damage Rate 159%/212%/265%/318%/371%/424%/477%/530%) to the target and all surrounding enemies with a 9%/12%/15%/18%/21%/24%/27%/30 chance of causing Stun for 4 seconds."
+    }
+  },
+  "empress-wu": {
+    "Name": "Empress Wu",
+    "Description": "Empress Supreme",
+    "Troop Type": "Bowman",
+    "Element": "Fire",
+    "Position": "Magic",
+    "Attributes": {
+      "Strength": 19,
+      "Agility": 32,
+      "Intelligence": 47,
+      "Physique": 24,
+      "Aptitude": 32,
+      "Energy Regen.": 100
+    },
+    "Active Skill": {
+      "Name": "Imperial Fire",
+      "Description": "Inflicts Magical Damage (Damage Rate 306%/348%/390%/432%/474%/516%/558%/600%) to 1 random enemy unit, and has a 60% chance of causing equal damage to another nearby random enemy unit, up to 3 times."
+    }
+  },
+  "frederick-i": {
+    "Name": "Frederick I",
+    "Description": "Emperor Barbarossa",
+    "Element": "Fire",
+    "Troop Type": "Spearman",
+    "Position": "Attack",
+    "Tier": "S",
+    "Attributes": {
+      "Strength": 48,
+      "Agility": 19,
+      "Intelligence": 14,
+      "Physique": 37,
+      "Aptitude": 17,
+      "Energy Regen.": 53
+    },
+    "Active Skill": {
+      "Name": "Path of Flame",
+      "Description": "Inflicts Physical Damage (Damage Rate 156%/208%/260%/312%/364%/416%/468%/520%) on the enemy targets directly ahead, and recovers your HP equivalent to 30% of the damage amount."
+    },
+    "sprite_path": "/images/sprites/frederick-i.png"
+  },
+  "genghis-khan": {
+    "Name": "Genghis Khan",
+    "Description": "The First Great Khan",
+    "Troop Type": "Bowman",
+    "Element": "Lightning",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 39,
+      "Agility": 29,
+      "Intelligence": 27,
+      "Physique": 29,
+      "Aptitude": 22,
+      "Energy Regen.": 71
+    },
+    "Active Skill": {
+      "Name": "Arrow Storm",
+      "Description": "Inflicts Physical Damage (Damage Rate 132%/176%/176%/220%/264%/308%/352%/396%/440%) to all enemies, and causes Wound-enemies cannot be healed for 10 seconds."
+    }
+  },
+  "gilgamesh": {
+    "Name": "Gilgamesh",
+    "Description": "Hero King of Sumeria",
+    "Troop Type": "Bowman",
+    "Element": "Holy",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 37,
+      "Agility": 42,
+      "Intelligence": 29,
+      "Physique": 27,
+      "Aptitude": 29,
+      "Energy Regen.": 62
+    },
+    "Active Skill": {
+      "Name": "Golden Capital",
+      "Description": "Purifies the field with Holy Fire, inflicting Physical Damage (Damage Rate 120%/160%/200%/240%/280%/320%/360%/400%) on all enemies and afflicting them with Judgment, which inflicts Physical Damage (Damage Rate 24%/32%/40%/48%/56%/64%/72%/80%) once every 3 seconds for 9 seconds."
+    },
+    "sprite_path": "/images/sprites/gilgamesh.png"
+  },
+  "hannibal-barca": {
+    "Name": "Hannibal Barca",
+    "Description": "Father of Strategy",
+    "Troop Type": "Shieldman",
+    "Element": "Wind",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 42,
+      "Agility": 30,
+      "Intelligence": 24,
+      "Physique": 35,
+      "Aptitude": 22,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Howling Blast",
+      "Description": "Increases your Damage by 13.5%/18%/22.5%/27%/31.5%/36%/40.5%/45% and causes Cleave - each normal attack will cause 27%/36%/45%/54%/63%/72%/81%/90% damage to an additional nearby target for 8 seconds."
+    },
+    "sprite_path": "/images/sprites/hannibal-barca.png"
+  },
+  "harald-iii": {
+    "Name": "Harald III",
+    "Description": "Hard Ruler",
+    "Troop Type": "Shieldman",
+    "Element": "Water",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 32,
+      "Agility": 37,
+      "Intelligence": 21,
+      "Physique": 34,
+      "Aptitude": 24,
+      "Energy Regen.": 64
+    },
+    "Active Skill": {
+      "Name": "Glacier Incursion",
+      "Description": "Inflicts Physical Damage (Damage Rate 120%/160%/200%/240%/280%/320%/360%/400%) on a target enemy row, reducing its Physical Defence by 10.5%/14%/17.5%/21%/24.5%/28%/31.5%/35%, and has a 55% chance of Suffocating them, inflicting Physical Damage (Damage Rate 90%/120%/150%/180%/210%/240%/270%/300%) on them every 3s for 6s."
+    },
+    "sprite_path": "/images/sprites/harald-iii.png"
+  },
+  "hippolyta": {
+    "Name": "Hippolyta",
+    "Description": "Queen of the Amazon",
+    "Troop Type": "Shieldman",
+    "Element": "Fire",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 32,
+      "Agility": 42,
+      "Intelligence": 22,
+      "Physique": 32,
+      "Aptitude": 32,
+      "Energy Regen.": 100
+    },
+    "Active Skill": {
+      "Name": "Flaming Smite",
+      "Description": "Fires heavenly fire 5 times, each time inflicting Physical Damage (Damage Rate 36%/48%/60%/72%/84%/96%/108%/120%) on a random enemy troop and reducing its Energy by 100 and attack speed by 10% (stackable) for 6s."
+    },
+    "sprite_path": "/images/sprites/hippolyta.png"
+  },
+  "julius-caesar": {
+    "Name": "Julius Caesar",
+    "Description": "Roman Dictator",
+    "Troop Type": "Spearman",
+    "Element": "Holy",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 24,
+      "Agility": 22,
+      "Intelligence": 30,
+      "Physique": 40,
+      "Aptitude": 32,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Golden Ruler",
+      "Description": "Deals Physical Damage (Damage Rate 60%/80%/100%/120%/140%/160%/180%/200%) to all enemies, and has a 60% chance of Disarming the enemy target with the highest Physical Attack and the highest Magical Attack, reducing the damage it deals by 9%/12%/15%/18%/21%/24%/27%/30% for 8s."
+    },
+    "sprite_path": "/images/sprites/julius-caesar.png"
+  },
+  "king-arthur": {
+    "Name": "King Arthur",
+    "Description": "King of Camelot",
+    "Troop Type": "Cavalry",
+    "Element": "Wind",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 26,
+      "Agility": 22,
+      "Intelligence": 17,
+      "Physique": 42,
+      "Aptitude": 37,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Wind Ruler",
+      "Description": "Reduces all damage you receive by 10.5%/14%/17.5%/21%/24.5%/28%/31.5%/35%, and has a 60% chance of reflecting 15%/20%/25%/30%/35%/40%/45%/50% of the damage back on the attacker for 6 seconds."
+    },
+    "sprite_path": "/images/sprites/king-arthur.png"
+  },
+  "leonidas": {
+    "Name": "Leonidas",
+    "Description": "King of Sparta",
+    "Troop Type": "Spearman",
+    "Element": "Earth",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 26,
+      "Agility": 32,
+      "Intelligence": 14,
+      "Physique": 39,
+      "Aptitude": 29,
+      "Energy Regen.": 64
+    },
+    "Active Skill": {
+      "Name": "Earth Splitter",
+      "Description": "Inflicts Physical Damage (Damage Rate 75%/100%/125%/150%/175%/200%/225%/250%) to all enemies, and reduces the damage you receive by 9%/12%/15%/18%/21%/24%/27%/30% for 6 seconds."
+    },
+    "sprite_path": "/images/sprites/leonidas.png"
+  },
+  "merlin": {
+    "Name": "Merlin",
+    "Description": "The Great Wizard",
+    "Troop Type": "Bowman",
+    "Element": "Water",
+    "Position": "Magic",
+    "Attributes": {
+      "Strength": 14,
+      "Agility": 21,
+      "Intelligence": 48,
+      "Physique": 26,
+      "Aptitude": 22,
+      "Energy Regen.": 66
+    },
+    "Active Skill": {
+      "Name": "Prophecy",
+      "Description": "Deals Magical Damage (Damage Rate 265.2%/301.6%/338%/374.4%/410.8%/447.2%/483.6%/520%) to all enemies. If the target has been Chilled, this damage is increased by 50%."
+    }
+  },
+  "peter-the-great": {
+    "Name": "Peter the Great",
+    "Description": "Emperor of All Russia",
+    "Troop Type": "Spearman",
+    "Element": "Lightning",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 40,
+      "Agility": 39,
+      "Intelligence": 35,
+      "Physique": 35,
+      "Aptitude": 35,
+      "Energy Regen.": 64
+    },
+    "Active Skill": {
+      "Name": "Mighty Thunder",
+      "Description": "Purifies the enemy targets directly ahead, dispelling all buffs and inflicting Physical Damage (Damage Rate 165%/220%/275%/330%/385%/440%/495%/550%)."
+    },
+    "sprite_path": "/images/sprites/peter-the-great.png"
+  },
+  "qin-emperor": {
+    "Name": "Qin Emperor",
+    "Description": "Unifying Ruler",
+    "Troop Type": "Bowman",
+    "Element": "Wind",
+    "Position": "Support",
+    "Attributes": {
+      "Strength": 22,
+      "Agility": 24,
+      "Intelligence": 32,
+      "Physique": 22,
+      "Aptitude": 39,
+      "Energy Regen.": 100
+    },
+    "Active Skill": {
+      "Name": "Dragon Power",
+      "Description": "Inflicts Wound on all enemy Units, preventing them from being healed. Increases Attack Speed of all Units by 7.5%/10%/12.5%/15%/17.5%/20%/22.5%/25%. Also grants Cleave to all Wind Immortals, so their normal attacks deal 15%/20%/25%/30%/35%/40%/45%/50% extra damage to a nearby enemy target. Lasts 8s."
+    }
+  },
+  "ramesses-ii": {
+    "Name": "Ramesses II",
+    "Description": "Last Glory of Egypt",
+    "Troop Type": "Spearman",
+    "Element": "Water",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 39,
+      "Agility": 35,
+      "Intelligence": 26,
+      "Physique": 32,
+      "Aptitude": 40,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Divine Judgement",
+      "Description": "Inflicts Physical Damage (Damage Factor 99%/132%/165%/198%/231%/264%/297%/330%) on enemy targets directly ahead and Disarms them so that their damage decreases by 6%/8%/10%/12%/14%/16%/18%/20% for 6s."
+    }
+  },
+  "richard-i": {
+    "Name": "Richard I",
+    "Description": "The Lionheart",
+    "Troop Type": "Shieldman",
+    "Element": "Lightning",
+    "Position": "Defence",
+    "Attributes": {
+      "Strength": 24,
+      "Agility": 27,
+      "Intelligence": 19,
+      "Physique": 43,
+      "Aptitude": 30,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Heaven's Wrath",
+      "Description": "Inflicts Physical Damage on enemy targets within a certain range (Damage Rate 51%/68%/85%/102%/119%/136%/153%/170%) and has a 12%/16%/20%/24%/28%/32%/36%/40% chance of Stunning them so that they cannot move or recover Energy for 4s."
+    },
+    "sprite_path": "/images/sprites/richard-i.png"
+  },
+  "saladin": {
+    "Name": "Saladin",
+    "Description": "Warrior King of Ayyubid",
+    "Troop Type": "Spearman",
+    "Element": "Wind",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 32,
+      "Agility": 42,
+      "Intelligence": 26,
+      "Physique": 37,
+      "Aptitude": 43,
+      "Energy Regen.": 53
+    },
+    "Active Skill": {
+      "Name": "Falcon Raid",
+      "Description": "Inflicts Physical Damage (Damage Rate 45%/60%/75%/90%/105%/120%/135%/150%) 3 times to all targets."
+    }
+  },
+  "siegfried": {
+    "Name": "Siegfried",
+    "Description": "Dragon Slayer",
+    "Troop Type": "Cavalry",
+    "Element": "Shadow",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 43,
+      "Agility": 30,
+      "Intelligence": 19,
+      "Physique": 32,
+      "Aptitude": 24,
+      "Energy Regen.": 54
+    },
+    "Active Skill": {
+      "Name": "Dragon Strike",
+      "Description": "Summons a giant sword to strike the ground, dealing Physical Damage (Damage Rate 396%/528%/660%/792%/924%/1056%/1188%/1320%) equally shared by enemy targets within range."
+    }
+  },
+  "theodora": {
+    "Name": "Theodora",
+    "Description": "Empress of Eastern Rome",
+    "Troop Type": "Bowman",
+    "Element": "Holy",
+    "Position": "Support",
+    "Attributes": {
+      "Strength": 26,
+      "Agility": 17,
+      "Intelligence": 40,
+      "Physique": 21,
+      "Aptitude": 40,
+      "Energy Regen.": 66
+    },
+    "Active Skill": {
+      "Name": "Divine Gift",
+      "Description": "Heals all allies' HP (regen rate 153%/174%/195%/216%/237%/258%/279%/300%) and dispels any continuous damage effects. If the target's HP is less than 50%, healing effect is increased by 100%."
+    }
+  },
+  "william-i": {
+    "Name": "William I",
+    "Description": "William the Conqueror",
+    "Troop Type": "Cavalry",
+    "Element": "Fire",
+    "Position": "Attack",
+    "Attributes": {
+      "Strength": 42,
+      "Agility": 37,
+      "Intelligence": 22,
+      "Physique": 35,
+      "Aptitude": 32,
+      "Energy Regen.": 53
+    },
+    "Active Skill": {
+      "Name": "Skyfire",
+      "Description": "Inflicts Physical Damage on the enemy targets directly ahead (Damage Rate 135%/180%/225%/270%/315%/360%/405%/450%), and increases the Crit Rate of all your troops by 6%/8%/10%/12%/14%/16%/18%/20% for 6s."
+    },
+    "sprite_path": "/images/sprites/william-i.png"
+  },
+  "yi-seong-gye": {
+    "Name": "Yi Seong-gye",
+    "Description": "Founder of Joseon",
+    "Troop Type": "Bowman",
+    "Element": "Lightning",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 32,
+      "Agility": 39,
+      "Intelligence": 27,
+      "Physique": 29,
+      "Aptitude": 29,
+      "Energy Regen.": 71
+    },
+    "Active Skill": {
+      "Name": "Heavenly Conquering",
+      "Description": "Inflicts Transfer to 2 random enemy units, and transfers 20% Physical/Magical Attack and Physical/Magical Defence to yourself, and then causes Physical Damage (Damage Rate 150%/200%/250%/300%/350%/400%/450%/500%) to those units; Transfer lasts 10 seconds."
+    },
+    "sprite_path": "/images/sprites/yi-seong-gye.png"
+  },
+  "yoshitsune": {
+    "Name": "Yoshitsune",
+    "Description": "Legendary Samurai Commander",
+    "Troop Type": "Bowman",
+    "Element": "Water",
+    "Position": "Range",
+    "Attributes": {
+      "Strength": 40,
+      "Agility": 40,
+      "Intelligence": 21,
+      "Physique": 29,
+      "Aptitude": 29,
+      "Energy Regen.": 66
+    },
+    "Active Skill": {
+      "Name": "Sky Feather",
+      "Description": "Shoot 3 arrows in a row, with each arrow inflicting Physical Damage (Damage Rate 123%/164%/205%/246%/287%/328%/369%/410%) to a random enemy unit. If the target has less than 50% troops, this damage increases by 50%."
+    },
+    "sprite_path": "/images/sprites/yoshitsune.png"
+  },
+  "zenobia": {
+    "Name": "Zenobia",
+    "Description": "Queen of Resisting Rome",
+    "Troop Type": "Bowman",
+    "Element": "Earth",
+    "Position": "Support",
+    "Attributes": {
+      "Strength": 24,
+      "Agility": 16,
+      "Intelligence": 37,
+      "Physique": 24,
+      "Aptitude": 40,
+      "Energy Regen.": 80
+    },
+    "Active Skill": {
+      "Name": "Empress' Favor",
+      "Description": "Restores HP (Regen Factor 183.6%/208.8%/234%/259.2%/284.4%/309.6%/334.8%/360%) to your 2 troops with the highest troop number losses and the 2 troops will regain HP (Regen Factor 61.2%/69.6%/78%/86.4%/94.8%/103.2%/111.6%/120%) for 6s with every successful hit with a Normal Attack."
+    }
+  }
+}

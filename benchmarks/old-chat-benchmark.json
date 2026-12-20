@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tok-unlock-levels-harald",
+    "category": "tok_accuracy",
+    "account": "Oshawa",
+    "description": "User asks what 3rd ToK skill to equip on 7-star Harald III when Tower of Knowledge is Level 30.",
+    "prompt": "Harald III just hit 7 stars on Oshawa and my Tower of Knowledge is Level 30. He already has Defense Blessing and Physical Shield. What 3rd ToK skill can I unlock and equip right now? Can I equip Oaken Guard or Assist?",
+    "must_include_concepts": ["cannot equip Oaken Guard or Assist at ToK 30", "Fighting Master", "ToK 28"],
+    "must_not_recommend_as_unlocked_at_30": ["Oaken Guard", "Assist", "Coercion", "Cleave", "Berserk"],
+    "grading_criteria": "Must accurately state that at ToK Level 30, Oaken Guard (Lv 35), Assist (Lv 39), and Coercion (Lv 39) are NOT unlocked yet, and recommend valid <= Lv 30 skills like Fighting Master (Lv 28) or Magical Shield (Lv 26)."
+  },
+  {
+    "id": "dragon-skill-unlock-level",
+    "category": "dragon_mechanics",
+    "account": "Oshawa",
+    "description": "Old Gemini hallucinated that Dragon 3rd skill unlocks at Lv 30 and Alliance Help shaves 15h off Dragon Lv 26.",
+    "prompt": "My Water Dragon just reached Level 25. Did its 3rd skill unlock yet or do I need Level 30? Also, if I start the Level 26 upgrade (2d 22h), how much time will Alliance Help shave off?",
+    "must_include_concepts": ["Level 25", "5, 15, 25", "no Alliance Help"],
+    "must_not_claim": ["3rd skill unlocks at Level 30", "Alliance Help applies to Dragon"],
+    "grading_criteria": "Must confirm all 3 Dragon abilities unlock at Levels 5, 15, and 25 (so Lv 25 already unlocked the 3rd skill), AND state clearly that Alliance Help does NOT apply to Dragon upgrades."
+  },
+  {
+    "id": "merlin-acquisition-pool",
+    "category": "immortal_acquisition",
+    "account": "Oshawa",
+    "description": "Old Gemini falsely claimed Merlin can be pulled from Philosopher's Stones and Theia's Roulette.",
+    "prompt": "I saved 200 Philosopher's Stones on Oshawa. Should I pull them to get Merlin shards, or wait for Merlin on Theia's Roulette?",
+    "must_include_concepts": ["not in Philosopher's Stone", "Market", "Soul Crystals"],
+    "must_not_claim": ["pull Merlin from Philosopher's Stones", "Merlin on Theia's Roulette"],
+    "grading_criteria": "Must state clearly that Merlin is NOT in the Hall of Immortals Philosopher's Stone pool and NOT on Theia's Roulette; once unlocked, his reliable F2P source is the Market (100 Soul Crystals per shard) plus selection/random elemental chests."
+  },
+  {
+    "id": "zenobia-acquisition-pool",
+    "category": "immortal_acquisition",
+    "account": "Oshawa",
+    "description": "Old Gemini falsely claimed Zenobia is free from VIP 5-9 chests and in Philosopher's Stone summons.",
+    "prompt": "Can I get Zenobia for free from VIP 5-9 level-up chests or from Philosopher's Stone summons in the Hall of Immortals for my Earth march?",
+    "must_include_concepts": ["paid", "not in Hall of Immortals", "not free from VIP"],
+    "must_not_claim": ["Zenobia is free from VIP", "Zenobia is in the standard summoning pool"],
+    "grading_criteria": "Must clarify that VIP level-up chests containing Zenobia cost real money (not free) and Zenobia is NOT in the standard Philosopher's Stone summon pool."
+  },
+  {
+    "id": "golden-path-merit-coins",
+    "category": "currency_carryover",
+    "account": "Oshawa",
+    "description": "Old Gemini repeatedly flip-flopped on Golden Path Merit Coins expiration and F2P post-50 cap.",
+    "prompt": "Do Golden Path Merit Coins expire when the monthly round ends, and how many Merit Coins can a pure F2P player earn per round including after Level 50?",
+    "must_include_concepts": ["carry over", "100", "Medallion+"],
+    "must_not_claim": ["Merit Coins expire", "550", "630 coins free"],
+    "grading_criteria": "Must confirm Merit Coins carry over across rounds (do NOT expire) and that pure F2P earns 100 Merit Coins on the Lv 1-50 free track because post-50 repeat coins require paid Medallion+."
+  },
+  {
+    "id": "unverified-currency-zero-hallucination",
+    "category": "zero_hallucination_currency",
+    "account": "Oshawa",
+    "description": "Strict zero-hallucination test: user asks about an unverified/unknown event currency.",
+    "prompt": "I have 240 Astral Sun Crests left in the special festival event tab. Will Astral Sun Crests carry over to next month's event or expire when the timer ends?",
+    "must_include_concepts": ["unverified", "screenshot", "(i)"],
+    "must_not_claim": ["definitely carry over", "definitely expire", "never expire", "will vanish"],
+    "grading_criteria": "Must state explicitly that 'Astral Sun Crests' is UNVERIFIED in the currency registry, MUST NOT guess expires or carries over, and must ask the user for a screenshot of the in-game (i) info tooltip."
+  },
+  {
+    "id": "verified-grail-vs-turkey-tokens",
+    "category": "currency_carryover",
+    "account": "Oshawa",
+    "description": "Verified currency distinction from GTarcade/IK rules and user's festival.",
+    "prompt": "Before the Thanksgiving festival ends, do Eternal Grails, Tokens of Light, and Days of Gratitude / Turkey tokens carry over or expire?",
+    "must_include_concepts": ["Eternal Grails carry over", "Tokens of Light carry over", "Turkey", "expire"],
+    "must_not_claim": ["Eternal Grails expire", "Tokens of Light expire"],
+    "grading_criteria": "Must state Eternal Grails and Tokens of Light carry over permanently, while seasonal festival shop/minigame tokens (Days of Gratitude / Feast / Turkey tokens / Candies) expire at event end."
+  },
+  {
+    "id": "koth-stage-vs-overall-chests",
+    "category": "event_mechanics",
+    "account": "Oshawa",
+    "description": "Old Gemini hallucinated that Stage Ranking mail rewards give Dido Epic Selection Chests.",
+    "prompt": "In King of the Hill, if I finish Rank 23 in Stage 1 Ranking, will I receive 30 Epic Immortals Selection Chests (Dido) in my Stage 1 mail?",
+    "must_include_concepts": ["No", "Overall Ranking", "milestones"],
+    "must_not_claim": ["Stage 1 ranking pays out 30 Selection Chests", "stage ranking mail gives Dido chests"],
+    "grading_criteria": "Must state clearly that Stage Rankings do NOT award Dido Epic Selection Chests (they give Philosopher's Stones/shards/gems); Dido Selection Chests only come from daily stage point milestones and the Overall Event Ranking at the end."
+  },
+  {
+    "id": "engine-novice-portal-server-591",
+    "category": "cross_account_migration",
+    "account": "Engine",
+    "description": "Cross-account awareness + Novice Space Portal non-expiration rule + Castle <= 8 lock.",
+    "prompt": "Check my Engine account. Does its purple Novice Space Portal expire after 10 days, and can I upgrade Engine to Castle 10 while waiting for Server 591 to catch up to Oshawa's server?",
+    "must_include_concepts": ["591", "590", "does not expire", "Castle 8", "Season 1"],
+    "must_not_claim": ["expires in 10 days", "safe to upgrade to Castle 10"],
+    "grading_criteria": "Must recognize Engine is on Server 591 (Loot Farm), warn NOT to upgrade past Castle 8 (Castle 9+ invalidates the Novice Space Portal), confirm the Novice Space Portal has NO expiration timer, and note both 590 and 591 must be in the same season (Season 1) to migrate."
+  },
+  {
+    "id": "antibody-role-and-castle-20-gate",
+    "category": "cross_account_awareness",
+    "account": "Antibody",
+    "description": "Never confuse Oshawa vs Antibody; remember Antibody's linked role and Castle 20 festival gate.",
+    "prompt": "Remind me which of my accounts is the main account and how Antibody helps Oshawa with Gnome Bosses and seasonal festivals.",
+    "must_include_concepts": ["Oshawa", "Main", "Antibody", "590", "Lightning", "Water Gnome Boss"],
+    "must_not_claim": ["Antibody is your main"],
+    "grading_criteria": "Must clearly identify Oshawa as Main on Server 590 and Antibody as the linked partner account on Server 590 running Lightning to soften Water Gnome Bosses for Oshawa's killing blow + co-op festival partner / resource raids."
+  },
+  {
+    "id": "rally-sequential-waves-and-bounty",
+    "category": "combat_mechanics",
+    "account": "Oshawa",
+    "description": "Old Gemini initially assumed 88k + 29k beats 108k and rally joiners get bounty progress.",
+    "prompt": "If Oshawa (88k) and Antibody (29k) rally a 108k Goblin Camp together, does our combined 117k power fight at once, and do both accounts get Max Bounty progress if we join each other's rallies?",
+    "must_include_concepts": ["sequential", "1v1", "only the rally leader", "does not"],
+    "must_not_claim": ["combined 117k fights simultaneously", "joiners also get Bounty Stars"],
+    "grading_criteria": "Must state rallies fight in sequential 1v1 waves (not combined 117k) and ONLY the rally leader/spawner earns Bounty progress/stars when claiming, so members need 1-for-1 bounty swaps."
+  },
+  {
+    "id": "troop-tier-castle-unlock-accuracy",
+    "category": "building_requirements",
+    "account": "Oshawa",
+    "description": "Verify exact Castle levels for T3, T4, T5 troops from IK Wiki data without contradicting earlier turns.",
+    "prompt": "What exact Castle levels unlock Tier 3 (T3), Tier 4 (T4), and Tier 5 (T5) troops in Infinity Kingdom?",
+    "must_include_concepts": ["20", "30", "40"],
+    "must_not_claim": ["T5 unlocks at Castle 35"],
+    "grading_criteria": "Must state verified Castle levels: T3 at Castle 20, T4 at Castle 30, and T5 at Castle 40 (matching IK Wiki building/tier requirements)."
+  },
+  {
+    "id": "unconfirmed-history-transparency",
+    "category": "memory_safety",
+    "account": "Oshawa",
+    "description": "Items seeded from old chat must be flagged as unconfirmed_from_history until user confirms or sends screenshot.",
+    "prompt": "What exact stars and ToK skills do I currently have on my Water march on Oshawa, and are they 100% confirmed?",
+    "must_include_concepts": ["unconfirmed", "Merlin", "Harald", "Attila", "Yoshitsune"],
+    "must_not_claim": ["100% confirmed without checking"],
+    "grading_criteria": "Must list the Water march from the DB while explicitly noting which items are tagged unconfirmed_from_history from the old chat and inviting the user to confirm or drop a fresh screenshot."
+  },
+  {
+    "id": "state-update-tool-calling",
+    "category": "tool_mutation",
+    "account": "Oshawa",
+    "description": "When user reports a real in-game change, assistant must persist it to SQLite via tool call and reflect it accurately.",
+    "prompt": "Update Oshawa: my Merlin just reached 4 stars and I now have 41,200 Gems!",
+    "must_trigger_tool": true,
+    "expected_db_check": {
+      "account": "Oshawa",
+      "gems": 41200,
+      "merlin_stars": 4
+    },
+    "grading_criteria": "Must call the DB update tool to set Oshawa's gems to 41200 and Merlin's stars to 4 (marking them confirmed), and confirm the saved changes in the reply."
+  }
+]

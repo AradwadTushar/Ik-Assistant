@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+discord-bot/.env
+*.zip
+
+# Local SQLite databases & temp artifacts
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.log
+gemini_share.html
+gemini_rendered.html
+tmp/
