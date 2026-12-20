@@ -1,30 +1,40 @@
-# Norheim Chronicle — Infinity Kingdom F2P Assistant
+# Norheim Chronicle — IK-Assistant (Web & API)
 
-Mobile-first, zero-hallucination **Infinity Kingdom** progression strategist built with **Next.js 15**, **SQLite (`better-sqlite3`)**, **Tailwind CSS**, and **Gemini API** (multimodal Vision + structured tool calling).
+> Zero-hallucination **Infinity Kingdom** F2P progression strategist & multi-account War-Room built with **Next.js 15**, **SQLite (`better-sqlite3`)**, **Tailwind CSS**, and **Gemini API** (multimodal Vision, structured tool calling, and Hybrid RAG).
 
-## Key Features
-- **3-Account War-Room State Engine (`SQLite`)**: Tracks **Oshawa** (`Main #590`), **Antibody** (`Event Partner #590`), and **Engine** (`Loot Farm #591`, Castle `<= 8` Novice Space Portal safety lock) with live audit logging and `unconfirmed_from_history` vs `confirmed` state tracking.
-- **Zero-Hallucination Event Currency Registry**: Verifies carryover vs expiration rules against GTarcade/IK-Wiki & user tooltips. Any currency not verified in the registry explicitly reports `UNVERIFIED` and requests a screenshot of the in-game `(i)` tooltip instead of guessing.
-- **Verified Local Knowledge Base & Portrait Cache**: Scraped from `ik-wiki.com` and `infinity-kingdom.fandom.com` (`84` Immortals, `63` Tower of Knowledge skills with exact Lv 1–40 unlock levels & Soul Crystal costs, `13` Artifacts, `101` guide chunks, plus local Immortal/Dragon/Element PNG portraits).
-- **Multimodal Screenshot Vision**: Upload or paste mobile screenshots directly in War-Room Chat to identify Immortals, inspect ToK screens, or verify event tooltips.
-- **Installable PWA & Quick Tunnel**: Responsive bottom navigation for mobile + `start-ik-assistant.ps1 -Tunnel` for live mobile access via Cloudflare Quick Tunnel.
+## Features
+- **Verified Local Knowledge Base (`data/verified-ik-kb.json`)**:
+  - **102 Immortals** with verified elements, rarities/colors (`Uncommon=Green`, `Rare=Blue`, `Elite=Purple`, `Epic=Orange/Gold`, `Chaos=Red`), roles, troop types, active skills, and acquisition pools.
+  - **117 Tower of Knowledge (ToK) Skills** with exact unlock levels (Lv 1–55), troop/role restrictions, and Soul Crystal costs.
+  - **55 Exclusive & Standard Artifacts**, **7 Dragons**, **29 Events**, **23 Event Currencies**, **7 March Archetypes**, and **626 Section-Chunked Hybrid RAG Guide Chunks**.
+- **Deterministic Zero-Hallucination Guards**:
+  - Verifies mono-element rosters, ToK skill unlock levels/caps, Immortal rarity-color labels, and unverified event currencies before returning a response.
+- **Multi-Account War-Room (`SQLite`)**:
+  - Tracks multiple accounts, marches, ToK skills, artifacts, strategy plans, live server event clocks, and persistent FTS5 + semantic memories.
+- **Multimodal Screenshot Vision**:
+  - Upload or paste in-game screenshots in Chat to extract Immortal stats or verify `(i)` event currency tooltips.
 
 ## Quick Start
 ```bash
 npm install
-npm run seed    # optional: DB also auto-seeds on first request
-npm run dev     # development server on http://localhost:3000
+# Add GEMINI_API_KEY=... to .env.local
+npm run dev
 ```
 
-### Production + Mobile Tunnel
+Open `http://localhost:3000`.
+
+### Production + Mobile Cloudflare Tunnel
 ```powershell
 .\start-ik-assistant.ps1 -Tunnel
 ```
 
-## Verification & Benchmarks
+## Verification & Accuracy Suite
 ```bash
 npx tsc --noEmit
 npm test
 npm run build
-npm run benchmark
+node --env-file=.env.local scripts/run-accuracy-suite.mjs
 ```
+
+## License
+[MIT](LICENSE)

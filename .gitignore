@@ -13,6 +13,7 @@ build/
 .env.local
 .env.*.local
 discord-bot/.env
+discord-bot/
 *.zip
 
 # Local SQLite databases & temp artifacts
